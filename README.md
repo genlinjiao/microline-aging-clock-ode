@@ -6,6 +6,9 @@ Code, analysis scripts, and deposited artifacts for the manuscript:
 
 Author: Genlin Jiao (Independent Researcher)
 
+- GitHub: https://github.com/genlinjiao/microline-aging-clock-ode
+- Archived version (Zenodo): https://doi.org/10.5281/zenodo.25323354
+
 ## Layout
 
 - `code/` — deterministic ODE implementations of the five mechanistic loops (P, M, E, ASR, T) and the coupled P-M model.

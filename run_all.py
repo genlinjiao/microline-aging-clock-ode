@@ -21,7 +21,7 @@ for script in ["proteostasis_link.py", "mtqc_clock.py", "epi_clock.py",
 
 for pattern in ("*_output.json", "*_calibration*.json"):
     for f in CODE.glob(pattern):
-        shutil.copy2(f, DATA_OUT / f.name)
+        shutil.move(str(f), DATA_OUT / f.name)
 
 run([sys.executable, ANALYSIS / "joint_sensitivity.py"], cwd=ANALYSIS)
 run([sys.executable, ANALYSIS / "threshold_and_matching_checks.py"], cwd=ANALYSIS)
