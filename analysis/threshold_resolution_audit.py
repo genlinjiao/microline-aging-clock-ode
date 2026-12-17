@@ -97,7 +97,7 @@ def sim_e_highres(ros_by_year, p, dt=0.05, years=100.0):
     return np.array(ts), np.array(Es)
 
 
-def sim_asr_highres(ros_by_year, p, k_ros_asr, d_in_base, dt=0.05, years=80.0):
+def sim_asr_highres(ros_by_year, p, k_ros_asr, d_in_base, dt=0.05, years=75.0):
     A, S = 0.90, 0.18
     ts, ratios = [25.0], [A / S]
     t_age = 25.0

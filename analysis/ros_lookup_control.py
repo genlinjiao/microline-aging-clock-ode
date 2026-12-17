@@ -43,7 +43,7 @@ def maps_for(tr_m):
 
 
 def sim_asr_unified(ros_by_year, k_ros_asr=0.03, d_in_base=0.010,
-                    years=80.0, dt=0.25):
+                    years=75.0, dt=0.25):
     """ASR integrator with unified int(t_age) indexing of the annual ROS map."""
     p = dict(asr.DEFAULTS)
     A, S = 0.90, 0.18

@@ -22,8 +22,9 @@ DEFAULTS = dict(k_sen=0.050, kappa=0.30, k_clear=0.167, d_in=0.010,
                 A_floor=0.05)
 
 
-def sim_ros_asr(ros_by_year, k_ros_asr=0.12, d_in_base=0.010, years=80.0,
+def sim_ros_asr(ros_by_year, k_ros_asr=0.12, d_in_base=0.010, years=75.0,
                 dt=0.25, nmn=False, exercise=False):
+    """Integrate from chronological age 25 y to 100 y (75-year span)."""
     """ROS 注入版 AgingODE: d_in(t) = d_in_base + k_ros_asr·ROS(t)。"""
     p = dict(DEFAULTS)
     A, S = 0.90, 0.18

@@ -68,13 +68,13 @@
       "delta": 0.25,
       "highres_order_preserved_n": 3,
       "highres_order_preserved_fraction": 0.003,
-      "highres_all_five_defined_n": 437,
-      "highres_all_five_defined_fraction": 0.437,
+      "highres_all_five_defined_n": 435,
+      "highres_all_five_defined_fraction": 0.435,
       "highres_conditional_order_fraction": 0.0069,
       "native_order_preserved_n": 3,
       "native_order_preserved_fraction": 0.003,
-      "native_all_five_defined_n": 437,
-      "native_all_five_defined_fraction": 0.437,
+      "native_all_five_defined_n": 435,
+      "native_all_five_defined_fraction": 0.435,
       "native_conditional_order_fraction": 0.0069
     }
   ]
