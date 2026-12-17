@@ -35,7 +35,7 @@ python run_all.py
 
 `run_all.py` runs the five-loop implementations and all analysis scripts. All integrations are deterministic (no stochastic components; the joint sensitivity analysis uses a fixed seed, 20261217).
 
-Key nominal natural-arm output-grid threshold-crossing ages are P = 56.0, E = 61.0, ASR = 74.25, M = 79.0, and T = 91.75 years; a common 0.05-y interpolated event-resolution audit gives P 55.21, E 59.97, ASR 74.23, M 78.92, and T 91.57 years, preserving the order P < E < ASR < M < T. The model nominal order reverses the literature-synthesized ASR–M pair. Joint perturbation of the 32 nominal parameters preserves the model nominal order in 100% of 1,000 samples at ±0.2%, 60.6% at ±1%, 10.1% at ±5%, and 0.3% at ±25%; a dense ±0.2%–±1.0% scan is included in Supplementary Table S9.
+Key nominal natural-arm output-grid threshold-crossing ages are P = 56.0, E = 61.0, ASR = 74.25, M = 79.0, and T = 91.75 years; a common 0.05-y interpolated event-resolution audit gives P 55.21, E 59.97, ASR 74.23, M 78.92, and T 91.57 years, preserving the order P < E < ASR < M < T. The model nominal order reverses the literature-synthesized ASR–M pair. Joint perturbation of the 32 nominal parameters preserves the model nominal order in 100% of 1,000 samples at ±0.2%, 60.6% at ±1%, 10.1% at ±5%, and 3 of 1,000 samples at ±25%. The ASR loop is initialized at chronological age 25 y and integrated to 100 y; a dense ±0.2%–±1.0% scan is included in Supplementary Table S9.
 
 ## Scope and limitations
 
