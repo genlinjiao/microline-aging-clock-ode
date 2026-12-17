@@ -1,0 +1,33 @@
+loop,parameter,nominal_value,range_0_75,range_1_25,sampling_ranges,unit,role,sampled_jointly
+P,P_k_form0,0.05,0.0375,0.0625,±0.2%; ±1%; ±5%; ±25%,yr^-1,basal proteostasis damage-production term,yes
+P,P_k_couple,1.5,1.125,1.875,±0.2%; ±1%; ±5%; ±25%,yr^-1,ROS-to-damage coupling coefficient in P loop,yes
+P,P_L_cap,0.35,0.2625,0.4375,±0.2%; ±1%; ±5%; ±25%,dimensionless,lysosomal/lipofuscin capacity (C_total),yes
+P,P_phi,0.02,0.015,0.025,±0.2%; ±1%; ±5%; ±25%,dimensionless,autophagy-mediated deposition coefficient (phi),yes
+P,P_phi_ox,0.004,0.003,0.005,±0.2%; ±1%; ±5%; ±25%,yr^-1,direct cytosolic oxidative deposition coefficient (phi_ox),yes
+P,P_k_deg,0.005,0.00375,0.00625,±0.2%; ±1%; ±5%; ±25%,yr^-1,lipofuscin degradation/clearance rate,yes
+M,M_k_ros_base,0.1,0.075,0.125,±0.2%; ±1%; ±5%; ±25%,dimensionless,baseline ROS leakage,yes
+M,M_k_ros,1.0,0.75,1.25,±0.2%; ±1%; ±5%; ±25%,dimensionless,ROS production coefficient per lost mitochondrial function,yes
+M,M_k_mi,0.28,0.21,0.35,±0.2%; ±1%; ±5%; ±25%,yr^-1,miR-34a induction rate by ROS,yes
+M,M_d_mi,0.25,0.1875,0.3125,±0.2%; ±1%; ±5%; ±25%,yr^-1,miR-34a decay rate,yes
+M,M_k_nad,0.3,0.225,0.375,±0.2%; ±1%; ±5%; ±25%,yr^-1,NAD+ synthesis parameter (NAMPT),yes
+M,M_d_n,0.3,0.225,0.375,±0.2%; ±1%; ±5%; ±25%,yr^-1,NAD+ consumption rate,yes
+M,M_k_rep,0.77,0.5775,0.9625,±0.2%; ±1%; ±5%; ±25%,yr^-1,mitochondrial regeneration/biogenesis rate,yes
+M,M_k_dmg,0.5,0.375,0.625,±0.2%; ±1%; ±5%; ±25%,yr^-1,ROS-induced mitochondrial damage coefficient,yes
+E,E_k_ros_mi,0.55,0.4125,0.6875,±0.2%; ±1%; ±5%; ±25%,yr^-1,ROS-to-miR-29 induction coefficient,yes
+E,E_mi_base,0.06,0.045,0.075,±0.2%; ±1%; ±5%; ±25%,yr^-1,basal age-dependent miR-29 drift term,yes
+E,E_K_mi,0.55,0.4125,0.6875,±0.2%; ±1%; ±5%; ±25%,dimensionless,miR-29 half-effect constant for DNMT3 repression,yes
+E,E_k_maint,2.0,1.5,2.5,±0.2%; ±1%; ±5%; ±25%,yr^-1,methylation maintenance rate,yes
+E,E_k_drift,0.85,0.6375,1.0625,±0.2%; ±1%; ±5%; ±25%,yr^-1,ROS/miR-29 epigenetic drift coefficient,yes
+ASR,ASR_k_ros_asr,0.03,0.0225,0.0375,±0.2%; ±1%; ±5%; ±25%,yr^-1,ROS-to-damage-production coupling in ASR backbone,yes
+ASR,ASR_k_sen,0.05,0.0375,0.0625,±0.2%; ±1%; ±5%; ±25%,yr^-1,senescence proliferation term,yes
+ASR,ASR_kappa,0.3,0.225,0.375,±0.2%; ±1%; ±5%; ±25%,dimensionless,senescence self-amplification coefficient,yes
+ASR,ASR_k_clear,0.167,0.12525,0.20875,±0.2%; ±1%; ±5%; ±25%,yr^-1,autophagic clearance coupling coefficient,yes
+ASR,ASR_d_in_base,0.01,0.0075,0.0125,±0.2%; ±1%; ±5%; ±25%,yr^-1,basal damage input,yes
+ASR,ASR_d_age,0.015,0.01125,0.01875,±0.2%; ±1%; ±5%; ±25%,yr^-1,age-related autophagic decline coefficient,yes
+ASR,ASR_k_decline,0.15,0.1125,0.1875,±0.2%; ±1%; ±5%; ±25%,yr^-1,senescence-mediated autophagy decline coefficient,yes
+ASR,ASR_k0,0.1,0.075,0.125,±0.2%; ±1%; ±5%; ±25%,yr^-1,baseline autophagy/homeostatic coefficient,yes
+ASR,ASR_A_floor,0.05,0.0375,0.0625,±0.2%; ±1%; ±5%; ±25%,dimensionless,minimum autophagic-clearance floor,yes
+T,T_k_tel,0.011,0.00825,0.01375,±0.2%; ±1%; ±5%; ±25%,yr^-1,baseline telomere erosion rate,yes
+T,T_alpha,0.9,0.675,1.125,±0.2%; ±1%; ±5%; ±25%,dimensionless,ROS acceleration factor for telomere erosion,yes
+T,T_k_rec,0.008,0.006,0.01,±0.2%; ±1%; ±5%; ±25%,yr^-1,telomerase compensation rate,yes
+T,T_kappa,0.3,0.225,0.375,±0.2%; ±1%; ±5%; ±25%,dimensionless,telomerase compensation efficiency,yes

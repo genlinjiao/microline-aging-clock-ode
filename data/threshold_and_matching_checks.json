@@ -1,0 +1,257 @@
+{
+  "k_mi_scan": [
+    {
+      "k_mi": 0.26,
+      "collapse_age": null
+    },
+    {
+      "k_mi": 0.262,
+      "collapse_age": null
+    },
+    {
+      "k_mi": 0.264,
+      "collapse_age": null
+    },
+    {
+      "k_mi": 0.266,
+      "collapse_age": null
+    },
+    {
+      "k_mi": 0.268,
+      "collapse_age": null
+    },
+    {
+      "k_mi": 0.27,
+      "collapse_age": null
+    },
+    {
+      "k_mi": 0.272,
+      "collapse_age": null
+    },
+    {
+      "k_mi": 0.274,
+      "collapse_age": 95.75
+    },
+    {
+      "k_mi": 0.276,
+      "collapse_age": 89.25
+    },
+    {
+      "k_mi": 0.278,
+      "collapse_age": 83.75
+    },
+    {
+      "k_mi": 0.28,
+      "collapse_age": 79.0
+    },
+    {
+      "k_mi": 0.282,
+      "collapse_age": 75.0
+    },
+    {
+      "k_mi": 0.284,
+      "collapse_age": 71.5
+    },
+    {
+      "k_mi": 0.286,
+      "collapse_age": 68.25
+    },
+    {
+      "k_mi": 0.288,
+      "collapse_age": 65.25
+    },
+    {
+      "k_mi": 0.29,
+      "collapse_age": 62.75
+    },
+    {
+      "k_mi": 0.292,
+      "collapse_age": 60.5
+    },
+    {
+      "k_mi": 0.294,
+      "collapse_age": 58.5
+    },
+    {
+      "k_mi": 0.296,
+      "collapse_age": 56.5
+    },
+    {
+      "k_mi": 0.298,
+      "collapse_age": 54.75
+    },
+    {
+      "k_mi": 0.3,
+      "collapse_age": 53.25
+    }
+  ],
+  "dt_convergence_M": {
+    "0.26": {
+      "0.05": null,
+      "0.025": null,
+      "0.0125": null,
+      "0.005": null
+    },
+    "0.28": {
+      "0.05": 79.0,
+      "0.025": 79.0,
+      "0.0125": 79.0,
+      "0.005": 79.0
+    },
+    "0.3": {
+      "0.05": 53.25,
+      "0.025": 53.25,
+      "0.0125": 53.25,
+      "0.005": 53.25
+    }
+  },
+  "k_ros_asr_scan": [
+    {
+      "k_ros_asr": 0.02,
+      "collapse_age": 99.0
+    },
+    {
+      "k_ros_asr": 0.022,
+      "collapse_age": 92.8
+    },
+    {
+      "k_ros_asr": 0.024,
+      "collapse_age": 87.2
+    },
+    {
+      "k_ros_asr": 0.026,
+      "collapse_age": 82.2
+    },
+    {
+      "k_ros_asr": 0.028,
+      "collapse_age": 78.0
+    },
+    {
+      "k_ros_asr": 0.03,
+      "collapse_age": 74.2
+    },
+    {
+      "k_ros_asr": 0.032,
+      "collapse_age": 71.0
+    },
+    {
+      "k_ros_asr": 0.034,
+      "collapse_age": 68.2
+    },
+    {
+      "k_ros_asr": 0.036,
+      "collapse_age": 65.8
+    },
+    {
+      "k_ros_asr": 0.038,
+      "collapse_age": 63.5
+    },
+    {
+      "k_ros_asr": 0.04,
+      "collapse_age": 61.5
+    }
+  ],
+  "dt_convergence_ASR": {
+    "0.25": 74.2,
+    "0.125": 74.2,
+    "0.0625": 74.2
+  },
+  "matching_point_sensitivity": [
+    {
+      "match_age": 40,
+      "ros_at_match": 0.4241,
+      "k_age_lin": 0.0159,
+      "linear_collapse": 66,
+      "coupled_collapse": 56,
+      "difference_years": 10.0
+    },
+    {
+      "match_age": 50,
+      "ros_at_match": 0.4629,
+      "k_age_lin": 0.01389,
+      "linear_collapse": 68,
+      "coupled_collapse": 56,
+      "difference_years": 12.0
+    },
+    {
+      "match_age": 60,
+      "ros_at_match": 0.5036,
+      "k_age_lin": 0.01259,
+      "linear_collapse": 70,
+      "coupled_collapse": 56,
+      "difference_years": 14.0
+    },
+    {
+      "match_age": 70,
+      "ros_at_match": 0.5498,
+      "k_age_lin": 0.01178,
+      "linear_collapse": 71,
+      "coupled_collapse": 56,
+      "difference_years": 15.0
+    },
+    {
+      "match_age": 80,
+      "ros_at_match": 0.6066,
+      "k_age_lin": 0.01137,
+      "linear_collapse": 72,
+      "coupled_collapse": 56,
+      "difference_years": 16.0
+    },
+    {
+      "match_age": 90,
+      "ros_at_match": 0.6824,
+      "k_age_lin": 0.01137,
+      "linear_collapse": 72,
+      "coupled_collapse": 56,
+      "difference_years": 16.0
+    }
+  ],
+  "dt_convergence_all_loops": [
+    {
+      "loop": "P (ROS-coupled natural arm)",
+      "production_dt_y": 0.05,
+      "refined_dt_y": 0.0125,
+      "collapse_age_production_y": 56,
+      "collapse_age_refined_y": 56,
+      "difference_y": 0.0
+    },
+    {
+      "loop": "M",
+      "production_dt_y": 0.05,
+      "refined_dt_y": 0.005,
+      "collapse_age_production_y": 79.0,
+      "collapse_age_refined_y": 79.0,
+      "difference_y": 0.0
+    },
+    {
+      "loop": "E",
+      "production_dt_y": 0.05,
+      "refined_dt_y": 0.005,
+      "collapse_age_production_y": 61,
+      "collapse_age_refined_y": 61,
+      "difference_y": 0.0
+    },
+    {
+      "loop": "ASR",
+      "production_dt_y": 0.25,
+      "refined_dt_y": 0.0625,
+      "collapse_age_production_y": 74.2,
+      "collapse_age_refined_y": 74.2,
+      "difference_y": 0.0
+    },
+    {
+      "loop": "T",
+      "production_dt_y": 0.05,
+      "refined_dt_y": 0.005,
+      "collapse_age_production_y": 91.8,
+      "collapse_age_refined_y": 91.8,
+      "difference_y": 0.0
+    }
+  ],
+  "dt_convergence_P_uncoupled_neural": {
+    "production_dt_y": 0.25,
+    "refined_dt_y": 0.0125,
+    "collapse_age_production_y": 73.75,
+    "collapse_age_refined_y": 73.65
+  }
+}
