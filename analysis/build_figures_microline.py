@@ -53,7 +53,7 @@ def fig1():
     ax.add_patch(plt.Rectangle((0, 0), 10.6, 7.4, fc=C["bg"], ec="none", zorder=-2))
 
     # 标题
-    ax.text(5.3, 7.05, "One ROS backbone, five mechanistic clocks",
+    ax.text(5.3, 7.05, "Directionally coupled shared-ROS architecture",
             ha="center", fontsize=10.5, fontweight="bold", color=C["ink"])
     ax.text(5.3, 6.72, "nominal natural-arm threshold crossings: "
             "56.0 / 61.0 / 74.25 / 79.0 / 91.75 y",
@@ -109,7 +109,7 @@ def fig1():
     # 底部干预条
     ax.add_patch(FancyBboxPatch((2.55, 0.22), 5.5, 0.55, boxstyle="round,pad=0.06",
                                 fc=C["intv"], ec="#8AA0B8", lw=0.8, zorder=4))
-    ax.text(5.3, 0.50, "NMN + exercise + rapamycin  ->  five-clock response",
+    ax.text(5.3, 0.50, "loop-specific interventions + upstream-ROS-only control",
             ha="center", va="center", fontsize=7.2, color="#2C4A6E", zorder=5)
 
     fig.savefig(os.path.join(OUT, "Figure_1.png"),
