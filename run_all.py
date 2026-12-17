@@ -25,6 +25,10 @@ for pattern in ("*_output.json", "*_calibration*.json"):
 
 run([sys.executable, ANALYSIS / "joint_sensitivity.py"], cwd=ANALYSIS)
 run([sys.executable, ANALYSIS / "threshold_and_matching_checks.py"], cwd=ANALYSIS)
+run([sys.executable, ANALYSIS / "ros_lookup_control.py"], cwd=ANALYSIS)
+run([sys.executable, ANALYSIS / "threshold_resolution_audit.py"], cwd=ANALYSIS)
+run([sys.executable, ANALYSIS / "dense_and_upstream_controls.py"], cwd=ANALYSIS)
+run([sys.executable, ANALYSIS / "single_parameter_scan.py"], cwd=ANALYSIS)
 run([sys.executable, ANALYSIS / "build_fig5_sensitivity.py"], cwd=ANALYSIS)
 run([sys.executable, ANALYSIS / "build_figures_microline.py"], cwd=ANALYSIS)
 print("\nDone.")

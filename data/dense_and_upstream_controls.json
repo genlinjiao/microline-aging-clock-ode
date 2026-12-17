@@ -1,0 +1,123 @@
+{
+  "dense_scan": [
+    {
+      "delta": 0.002,
+      "n_samples": 1000,
+      "order_preserved_n": 1000,
+      "order_preserved_fraction": 1.0,
+      "order_preserved_ci95_low": 0.9962,
+      "order_preserved_ci95_high": 1.0,
+      "all_five_defined_n": 1000,
+      "all_five_defined_fraction": 1.0,
+      "conditional_order_fraction": 1.0
+    },
+    {
+      "delta": 0.003,
+      "n_samples": 1000,
+      "order_preserved_n": 988,
+      "order_preserved_fraction": 0.988,
+      "order_preserved_ci95_low": 0.9791,
+      "order_preserved_ci95_high": 0.9931,
+      "all_five_defined_n": 1000,
+      "all_five_defined_fraction": 1.0,
+      "conditional_order_fraction": 0.988
+    },
+    {
+      "delta": 0.004,
+      "n_samples": 1000,
+      "order_preserved_n": 961,
+      "order_preserved_fraction": 0.961,
+      "order_preserved_ci95_low": 0.9471,
+      "order_preserved_ci95_high": 0.9713,
+      "all_five_defined_n": 1000,
+      "all_five_defined_fraction": 1.0,
+      "conditional_order_fraction": 0.961
+    },
+    {
+      "delta": 0.005,
+      "n_samples": 1000,
+      "order_preserved_n": 898,
+      "order_preserved_fraction": 0.898,
+      "order_preserved_ci95_low": 0.8777,
+      "order_preserved_ci95_high": 0.9153,
+      "all_five_defined_n": 1000,
+      "all_five_defined_fraction": 1.0,
+      "conditional_order_fraction": 0.898
+    },
+    {
+      "delta": 0.006,
+      "n_samples": 1000,
+      "order_preserved_n": 844,
+      "order_preserved_fraction": 0.844,
+      "order_preserved_ci95_low": 0.8202,
+      "order_preserved_ci95_high": 0.8652,
+      "all_five_defined_n": 995,
+      "all_five_defined_fraction": 0.995,
+      "conditional_order_fraction": 0.8482
+    },
+    {
+      "delta": 0.008,
+      "n_samples": 1000,
+      "order_preserved_n": 716,
+      "order_preserved_fraction": 0.716,
+      "order_preserved_ci95_low": 0.6873,
+      "order_preserved_ci95_high": 0.7431,
+      "all_five_defined_n": 976,
+      "all_five_defined_fraction": 0.976,
+      "conditional_order_fraction": 0.7336
+    },
+    {
+      "delta": 0.01,
+      "n_samples": 1000,
+      "order_preserved_n": 606,
+      "order_preserved_fraction": 0.606,
+      "order_preserved_ci95_low": 0.5754,
+      "order_preserved_ci95_high": 0.6358,
+      "all_five_defined_n": 938,
+      "all_five_defined_fraction": 0.938,
+      "conditional_order_fraction": 0.6461
+    }
+  ],
+  "upstream_ros_only": [
+    {
+      "loop": "M",
+      "natural_metric": "M_80 / collapse_y",
+      "natural_value": "0.4931 / 79.0",
+      "upstream_ros_only_value": "0.9385 / None",
+      "full_loop_specific_value": "0.9385 / None",
+      "upstream_flag": "NMN+exercise"
+    },
+    {
+      "loop": "P",
+      "natural_metric": "L_80 / collapse_y",
+      "natural_value": "1.490 / 56",
+      "upstream_ros_only_value": "1.137 / 74",
+      "full_loop_specific_value": "0.771 / 92",
+      "upstream_flag": "NMN+exercise ROS; no rapamycin multipliers"
+    },
+    {
+      "loop": "E",
+      "natural_metric": "E_80 / collapse_y",
+      "natural_value": "0.4336 / 61",
+      "upstream_ros_only_value": "0.8807 / None",
+      "full_loop_specific_value": "0.9984 / None",
+      "upstream_flag": "NMN-only M-loop ROS; no local k_ros_mi or antagomir"
+    },
+    {
+      "loop": "ASR",
+      "natural_metric": "ASR_80 / collapse_y",
+      "natural_value": "0.854 / 74.2",
+      "upstream_ros_only_value": "2.711 / None",
+      "full_loop_specific_value": "2.711 / None",
+      "upstream_flag": "NMN+exercise ROS only; no local terms"
+    },
+    {
+      "loop": "T",
+      "natural_metric": "T_90 / crisis_y",
+      "natural_value": "0.3059 / 91.8",
+      "upstream_ros_only_value": "0.3775 / None",
+      "full_loop_specific_value": "0.3980 / None",
+      "upstream_flag": "NMN+exercise ROS; no telomerase boost"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+parameter,nominal_value,grid_step_fraction,order_preserving_multiplier_min,order_preserving_multiplier_max,order_preserving_percent_min,order_preserving_percent_max,order_preserved_at_factor_minus_1pct,order_preserved_at_factor_plus_1pct,all_grid_points_preserved
+M_k_ros,1.0,0.001,0.988,1.007,-1.2,0.7,True,False,False
+M_k_ros_base,0.1,0.001,0.96,1.025,-4.0,2.5,True,True,False
+M_k_mi,0.28,0.001,0.982,1.011,-1.8,1.1,True,True,False
+M_k_dmg,0.5,0.001,0.983,1.01,-1.7,1.0,True,True,False
+M_k_rep,0.77,0.001,0.989,1.018,-1.1,1.8,True,True,False
+M_k_nad,0.3,0.001,0.989,1.018,-1.1,1.8,True,True,False

@@ -1,0 +1,6 @@
+loop,natural_metric,natural_value,upstream_ros_only_value,full_loop_specific_value,upstream_flag
+M,M_80 / collapse_y,0.4931 / 79.0,0.9385 / None,0.9385 / None,NMN+exercise
+P,L_80 / collapse_y,1.490 / 56,1.137 / 74,0.771 / 92,NMN+exercise ROS; no rapamycin multipliers
+E,E_80 / collapse_y,0.4336 / 61,0.8807 / None,0.9984 / None,NMN-only M-loop ROS; no local k_ros_mi or antagomir
+ASR,ASR_80 / collapse_y,0.854 / 74.2,2.711 / None,2.711 / None,NMN+exercise ROS only; no local terms
+T,T_90 / crisis_y,0.3059 / 91.8,0.3775 / None,0.3980 / None,NMN+exercise ROS; no telomerase boost

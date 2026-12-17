@@ -1,0 +1,81 @@
+{
+  "native_reported_grid_crossings_y": {
+    "P": 56.0,
+    "E": 61.0,
+    "ASR": 74.25,
+    "M": 79.0,
+    "T": 91.75
+  },
+  "highres_interpolated_crossings_y": {
+    "P": 55.209,
+    "E": 59.97,
+    "M": 78.917,
+    "ASR": 74.234,
+    "T": 91.566
+  },
+  "order_P_before_E_native": true,
+  "order_P_before_E_highres": true,
+  "order_ASR_before_M_native": true,
+  "order_ASR_before_M_highres": true,
+  "highres_order": [
+    "P",
+    "E",
+    "ASR",
+    "M",
+    "T"
+  ],
+  "joint_sensitivity": [
+    {
+      "delta": 0.002,
+      "highres_order_preserved_n": 1000,
+      "highres_order_preserved_fraction": 1.0,
+      "highres_all_five_defined_n": 1000,
+      "highres_all_five_defined_fraction": 1.0,
+      "highres_conditional_order_fraction": 1.0,
+      "native_order_preserved_n": 1000,
+      "native_order_preserved_fraction": 1.0,
+      "native_all_five_defined_n": 1000,
+      "native_all_five_defined_fraction": 1.0,
+      "native_conditional_order_fraction": 1.0
+    },
+    {
+      "delta": 0.01,
+      "highres_order_preserved_n": 617,
+      "highres_order_preserved_fraction": 0.617,
+      "highres_all_five_defined_n": 939,
+      "highres_all_five_defined_fraction": 0.939,
+      "highres_conditional_order_fraction": 0.6571,
+      "native_order_preserved_n": 606,
+      "native_order_preserved_fraction": 0.606,
+      "native_all_five_defined_n": 938,
+      "native_all_five_defined_fraction": 0.938,
+      "native_conditional_order_fraction": 0.6461
+    },
+    {
+      "delta": 0.05,
+      "highres_order_preserved_n": 107,
+      "highres_order_preserved_fraction": 0.107,
+      "highres_all_five_defined_n": 613,
+      "highres_all_five_defined_fraction": 0.613,
+      "highres_conditional_order_fraction": 0.1746,
+      "native_order_preserved_n": 101,
+      "native_order_preserved_fraction": 0.101,
+      "native_all_five_defined_n": 611,
+      "native_all_five_defined_fraction": 0.611,
+      "native_conditional_order_fraction": 0.1653
+    },
+    {
+      "delta": 0.25,
+      "highres_order_preserved_n": 3,
+      "highres_order_preserved_fraction": 0.003,
+      "highres_all_five_defined_n": 437,
+      "highres_all_five_defined_fraction": 0.437,
+      "highres_conditional_order_fraction": 0.0069,
+      "native_order_preserved_n": 3,
+      "native_order_preserved_fraction": 0.003,
+      "native_all_five_defined_n": 437,
+      "native_all_five_defined_fraction": 0.437,
+      "native_conditional_order_fraction": 0.0069
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "parameter": "M_k_ros",
+    "nominal_value": 1.0,
+    "grid_step_fraction": 0.001,
+    "order_preserving_multiplier_min": 0.988,
+    "order_preserving_multiplier_max": 1.007,
+    "order_preserving_percent_min": -1.2,
+    "order_preserving_percent_max": 0.7,
+    "order_preserved_at_factor_minus_1pct": true,
+    "order_preserved_at_factor_plus_1pct": false,
+    "all_grid_points_preserved": false
+  },
+  {
+    "parameter": "M_k_ros_base",
+    "nominal_value": 0.1,
+    "grid_step_fraction": 0.001,
+    "order_preserving_multiplier_min": 0.96,
+    "order_preserving_multiplier_max": 1.025,
+    "order_preserving_percent_min": -4.0,
+    "order_preserving_percent_max": 2.5,
+    "order_preserved_at_factor_minus_1pct": true,
+    "order_preserved_at_factor_plus_1pct": true,
+    "all_grid_points_preserved": false
+  },
+  {
+    "parameter": "M_k_mi",
+    "nominal_value": 0.28,
+    "grid_step_fraction": 0.001,
+    "order_preserving_multiplier_min": 0.982,
+    "order_preserving_multiplier_max": 1.011,
+    "order_preserving_percent_min": -1.8,
+    "order_preserving_percent_max": 1.1,
+    "order_preserved_at_factor_minus_1pct": true,
+    "order_preserved_at_factor_plus_1pct": true,
+    "all_grid_points_preserved": false
+  },
+  {
+    "parameter": "M_k_dmg",
+    "nominal_value": 0.5,
+    "grid_step_fraction": 0.001,
+    "order_preserving_multiplier_min": 0.983,
+    "order_preserving_multiplier_max": 1.01,
+    "order_preserving_percent_min": -1.7,
+    "order_preserving_percent_max": 1.0,
+    "order_preserved_at_factor_minus_1pct": true,
+    "order_preserved_at_factor_plus_1pct": true,
+    "all_grid_points_preserved": false
+  },
+  {
+    "parameter": "M_k_rep",
+    "nominal_value": 0.77,
+    "grid_step_fraction": 0.001,
+    "order_preserving_multiplier_min": 0.989,
+    "order_preserving_multiplier_max": 1.018,
+    "order_preserving_percent_min": -1.1,
+    "order_preserving_percent_max": 1.8,
+    "order_preserved_at_factor_minus_1pct": true,
+    "order_preserved_at_factor_plus_1pct": true,
+    "all_grid_points_preserved": false
+  },
+  {
+    "parameter": "M_k_nad",
+    "nominal_value": 0.3,
+    "grid_step_fraction": 0.001,
+    "order_preserving_multiplier_min": 0.989,
+    "order_preserving_multiplier_max": 1.018,
+    "order_preserving_percent_min": -1.1,
+    "order_preserving_percent_max": 1.8,
+    "order_preserved_at_factor_minus_1pct": true,
+    "order_preserved_at_factor_plus_1pct": true,
+    "all_grid_points_preserved": false
+  }
+]

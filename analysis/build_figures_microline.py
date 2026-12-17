@@ -56,7 +56,7 @@ def fig1():
     ax.text(5.3, 7.05, "One ROS backbone, five mechanistic clocks",
             ha="center", fontsize=10.5, fontweight="bold", color=C["ink"])
     ax.text(5.3, 6.72, "nominal natural-arm threshold crossings: "
-            "56.0 / 61.0 / 74.2 / 79.0 / 91.8 y",
+            "56.0 / 61.0 / 74.25 / 79.0 / 91.75 y",
             ha="center", fontsize=7.2, fontstyle="italic", color=C["muted"])
 
     # ROS 中心 hub
@@ -76,9 +76,9 @@ def fig1():
         dict(ang=234, name="P — proteostasis", mech="lipofuscin L vs autophagy",
              age="coupled collapse 56.0 y", col=C["P"]),
         dict(ang=306, name="T — telomere",  mech="erosion x (1 + a·ROS)",
-             age="crisis @ 91.8 y", col=C["T"]),
+             age="crisis @ 91.75 y", col=C["T"]),
         dict(ang=18,  name="ASR", mech="d_in(t) = base + k·ROS",
-             age="ratio<1 @ 74.2 y", col=C["ASR"]),
+             age="ratio<1 @ 74.25 y", col=C["ASR"]),
     ]
     rx, ry = 3.1, 2.05
     bw, bh = 2.30, 1.10
@@ -120,7 +120,7 @@ def fig1():
     print("fig1 v2 hub-and-spoke written")
 def fig2():
     loops = ["P\nproteostasis", "E\nepigenetic", "ASR", "M\nmito QC", "T\ntelomere"]
-    emergent = [56, 61, 74.2, 79, 91.8]
+    emergent = [56, 61, 74.25, 79, 91.75]
     cascade = [55, 60, 78, 75, 90]
     colors = [C_LOOP[k] for k in ("P", "E", "ASR", "M", "T")]
 
@@ -224,7 +224,7 @@ def fig34():
     print("fig3 written")
 
     # ---- Fig4: DNam 反查 ----
-    e_nat = epi_sim(ros_nat); e_iv = epi_sim(ros_iv, nmn=True)
+    e_nat = epi_sim(ros_nat); e_iv = epi_sim(ros_iv, antagomir=True, nmn=True)
     Et_nat = np.array(e_nat["E"], dtype=float); Et_iv = np.array(e_iv["E"], dtype=float)
     Et_ts = np.array(e_nat["ts"], dtype=float)
 

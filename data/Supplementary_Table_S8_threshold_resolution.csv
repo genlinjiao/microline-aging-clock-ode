@@ -1,0 +1,6 @@
+loop,native_reported_age_y,highres_interpolated_age_y,highres_minus_native_y,native_output_grid_y,highres_event_step_y
+P,56.0,55.209,-0.791,1.0,0.05
+E,61.0,59.97,-1.03,1.0,0.05
+M,79.0,78.917,-0.083,0.25,0.05
+ASR,74.25,74.234,-0.016,0.25,0.05
+T,91.75,91.566,-0.184,0.25,0.05
